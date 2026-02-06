@@ -1,1 +1,2 @@
-# Gravitaci-n-econ-mica-mundial
+# Gravitación-económica-mundial
+La energía es el elemento más dinámico dentro del proceso económico moderno. Es por ello que una de las formas de medir el nivel de desarrollo de un país es a través del índice de consumo anual de energía por habitante. Por la misma causa, se observa una estrecha correlación entre ese indicador y la renta o ingreso individual. Para corroborar lo dicho basta con recordar la crisis desatada en todo el mundo por las restricciones impuestas por los países árabes a la distribución de petróleo y por los desmesurados aumentos de su precio.
